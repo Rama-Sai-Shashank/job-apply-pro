@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>JobApplyPro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>JobApplyPro</h1>
+    <p class="subtitle">Save once, apply everywhere 🚀</p>
+
+    <label>Full Name</label>
+    <input id="fullName" type="text" placeholder="Your full name" />
+
+    <label>Email</label>
+    <input id="email" type="email" placeholder="your@email.com" />
+
+    <label>Phone</label>
+    <input id="phone" type="text" placeholder="+91..." />
+
+    <label>Location</label>
+    <input id="location" type="text" placeholder="Nellore, Andhra Pradesh" />
+
+    <label>LinkedIn URL</label>
+    <input id="linkedin" type="text" placeholder="https://linkedin.com/in/..." />
+
+    <label>Portfolio / GitHub URL</label>
+    <input id="portfolio" type="text" placeholder="https://..." />
+
+    <label>Headline / Current Role</label>
+    <input id="headline" type="text" placeholder="Final year CSE student | Full Stack Dev" />
+
+    <label>Key Skills (comma separated)</label>
+    <textarea id="skills" rows="2" placeholder="Python, React, FastAPI, AWS, MongoDB"></textarea>
+
+    <label>Short Summary / About You</label>
+    <textarea id="summary" rows="3" placeholder="2–3 lines about your experience & projects..."></textarea>
+
+    <div class="button-row">
+      <button id="saveBtn">💾 Save Profile</button>
+      <button id="fillBtn">⚡ Autofill This Page</button>
+    </div>
+
+    <p id="status" class="status"></p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
